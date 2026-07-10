@@ -1,0 +1,7 @@
+node_modules/
+.env
+.audio-cache/
+.playwright-mcp/
+demo-video/
+*.log
+qissacast-*.png
