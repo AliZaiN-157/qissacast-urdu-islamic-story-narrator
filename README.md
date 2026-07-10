@@ -8,7 +8,9 @@ QissaCast is a local web app for exploring Islamic stories in Urdu and generatin
 
 ### Product demo
 
-<video src="docs/demo-video/qissacast-product-demo.mp4" controls width="100%"></video>
+[![QissaCast product demo preview](docs/demo-video/qissacast-product-demo-preview.gif)](docs/demo-video/qissacast-product-demo.mp4)
+
+[Watch the full product demo video](docs/demo-video/qissacast-product-demo.mp4)
 
 ### Story library
 
